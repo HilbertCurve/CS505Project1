@@ -1,0 +1,38 @@
+INSERT INTO taxi_trip_data (
+    vendor_id,
+    pickup_datetime,
+    dropoff_datetime,
+    passenger_count,
+    trip_distance,
+    rate_code,
+    store_and_fwd_flag,
+    payment_type,
+    fare_amount,
+    extra,
+    mta_tax,
+    tip_amount,
+    tolls_amount,
+    imp_surcharge,
+    total_amount,
+    pickup_location_id,
+    dropoff_location_id
+)
+VALUES (
+    '1',
+    '2023-01-01 10:00:00',
+    '2023-01-01 10:20:00',
+    2,
+    5.5,
+    1,
+    'N',
+    2,
+    25.00,
+    1.00,
+    0.50,
+    0.00,
+    0.00,
+    0.30,
+    26.80,
+    100,
+    200
+);
