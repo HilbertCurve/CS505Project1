@@ -6,7 +6,7 @@ import sys
 import pandas as pd
 
 timer = ["/usr/bin/time", "-f", "%E", "--"]
-sql_params = ["psql", "-U", "ben", "-d", "ben", "--csv"]
+sql_params = ["psql", "-p", "9700", "-U", "ben", "-d", "ben", "--csv"]
 scripts = []
 if len(sys.argv) == 1:
     scripts = os.listdir('./scripts')
@@ -25,7 +25,7 @@ for s in scripts:
     print("Running " + s)
     if name in cleanups:
         print("\twith cleanup " + cleanups[name]+".sql")
-    for i in range(2):
+    for i in range(5):
         params = timer + sql_params + ["--file=./scripts/"+s]
 
         sp = subprocess.run(params, capture_output=True, text=True)
