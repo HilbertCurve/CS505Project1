@@ -19,6 +19,7 @@ CREATE TABLE taxi_trip_data (
 )
 USING columnar;
 \copy taxi_trip_data from 'taxi_trip_data.csv' csv header;
+CREATE TABLE taxi_trip_data_row AS SELECT * FROM taxi_trip_data;
 /*
 COPY taxi_trip_data(vendor_id, pickup_datetime, dropoff_datetime,
     passenger_count, trip_distance, rate_code, store_and_fwd_flag,
@@ -34,6 +35,7 @@ CREATE TABLE taxi_zone_geo (
 )
 USING columnar;
 \copy taxi_zone_geo from 'taxi_zone_geo.csv' csv header;
+CREATE TABLE taxi_zone_geo_row AS SELECT * FROM taxi_zone_geo;
 /*
 COPY taxi_zone_geo(zone_id,zone_name,borough,zone_geom)
 FROM './taxi_zone_geo.csv' DELIMITER ',' CSV HEADER;

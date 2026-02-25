@@ -1,0 +1,11 @@
+trial_name,trial_num,elapsed
+scale_fare_trip,0,1:25.45
+scale_fare_trip,1,1:55.66
+scale_fare_trip,2,1:41.57
+scale_fare_trip,3,1:51.93
+scale_fare_trip,4,1:53.58
+avg_trip_avg_fare,0,0:18.26
+avg_trip_avg_fare,1,0:11.90
+avg_trip_avg_fare,2,0:05.03
+avg_trip_avg_fare,3,0:04.98
+avg_trip_avg_fare,4,0:04.92

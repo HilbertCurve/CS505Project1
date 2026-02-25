@@ -1,0 +1,2 @@
+DROP INDEX IF EXISTS btree_idx;
+DROP INDEX IF EXISTS hash_idx;
